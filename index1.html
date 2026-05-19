@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Superconductivity Physics Games</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --text-color: #c9d1d9;
+            --accent-glow: #00f2fe;
+            --accent-hover: #4facfe;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(0, 242, 254, 0.6);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #8b949e;
+        }
+
+        .dashboard {
+            display: flex;
+            gap: 30px;
+            max-width: 900px;
+            width: 90%;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 2px solid #21262d;
+            border-radius: 16px;
+            padding: 30px;
+            width: 350px;
+            text-align: center;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Hover animation mimics magnetic levitation */
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-glow);
+            box-shadow: 0 10px 30px rgba(0, 242, 254, 0.3);
+        }
+
+        .card-icon {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            font-size: 1.6rem;
+            color: #ffffff;
+            margin: 10px 0;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #8b949e;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .play-btn {
+            background: linear-gradient(45deg, var(--accent-hover), var(--accent-glow));
+            color: #000;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover .play-btn {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Superconductivity Physics Portal</h1>
+        <p>Explore the zero-resistance world through interactive gaming!</p>
+    </header>
+
+    <main class="dashboard">
+
+        <!-- Game 1: Superconducting Runner -->
+        <a href="file:///C:/Users/vedik/Downloads/deepseek_html_20260515_45e38a%20(1).html" class="card" target="_blank">
+            <div>
+                <div class="card-icon">🏃⚡</div>
+                <h2>Superconducting Runner</h2>
+                <p>Race through a landscape of critical temperatures and magnetic fields. Keep your resistance at absolute zero to maintain maximum speed!</p>
+            </div>
+            <button class="play-btn">Launch Game</button>
+        </a>
+
+        <!-- Game 2: Superconducting Ludo -->
+        <a href="https://id-preview--9c1105cb-998d-4e71-988a-acc20c8f71e8.lovable.app/" class="card" target="_blank">
+            <div>
+                <div class="card-icon">🎲🧲</div>
+                <h2>Superconducting Ludo</h2>
+                <p>A classic board game re-imagined. Move your tokens across the grid using quantum tunneling and Meissner effect mechanics to defeat your opponents.</p>
+            </div>
+            <button class="play-btn">Launch Game</button>
+        </a>
+
+    </main>
+
+</body>
+</html>
